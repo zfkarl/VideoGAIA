@@ -4,6 +4,7 @@
   <img src="https://img.shields.io/badge/Python-3.10+-green.svg" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/API-OpenAI--compatible-blue.svg" alt="OpenAI-compatible API">
   <img src="https://img.shields.io/badge/Evaluation-ReAct-orange.svg" alt="ReAct Evaluation">
+  <a href="https://huggingface.co/datasets/Karl28/VideoGAIA"><img src="https://img.shields.io/badge/🤗%20Dataset-VideoGAIA-yellow.svg" alt="VideoGAIA Dataset"></a>
 </p>
 
 VideoGAIA is a benchmark for **agentic video understanding**. This repository provides the open-source **agent-loop inference and evaluation framework** for evaluating OpenAI-compatible multimodal models with a unified ReAct harness.
@@ -56,7 +57,7 @@ videogaia/
 └── tests/                      # ✅ Unit tests
 ```
 
-The ReAct system prompt is defined in [`videogaia/agent_loop/agent.py`](videogaia/agent_loop/agent.py). The benchmark data is released separately under `videogaia_data/` and is not duplicated in this repository.
+The ReAct system prompt is defined in [`videogaia/agent_loop/agent.py`](videogaia/agent_loop/agent.py). The benchmark data is released separately on [🤗 Hugging Face](https://huggingface.co/datasets/Karl28/VideoGAIA) and is not duplicated in this repository.
 
 ## 🚀 Quick Start
 
@@ -100,7 +101,15 @@ The model endpoint must accept OpenAI-style multimodal messages containing base6
 
 ### 3. Prepare the Dataset
 
-Place the separately released dataset next to this repository:
+Download the [VideoGAIA dataset](https://huggingface.co/datasets/Karl28/VideoGAIA) from Hugging Face:
+
+```bash
+hf download Karl28/VideoGAIA \
+  --repo-type dataset \
+  --local-dir ../videogaia_data
+```
+
+Place the downloaded dataset next to this repository:
 
 ```text
 videogaia-release/
