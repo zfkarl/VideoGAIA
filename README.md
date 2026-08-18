@@ -167,13 +167,25 @@ outputs/full_run/
 
 Generated frames are deleted after each sample by default, while the complete textual trajectory is retained. Add `--keep-generated-frames` when frame-level debugging is needed.
 
-## 📚 Citation
-
-Citation metadata will be added with the public VideoGAIA paper release.
-
 ## 🙏 Acknowledgments
 
 - [OpenAI Python SDK](https://github.com/openai/openai-python) — OpenAI-compatible model communication
 - [PyAV](https://github.com/PyAV-Org/PyAV) and [OpenCV](https://github.com/opencv/opencv-python) — video decoding and frame sampling
 - [Serper](https://serper.dev/) — web search
 - [Jina Reader](https://jina.ai/reader/) — webpage content extraction
+
+## 📚 Citation
+
+If you find Orchestra-o1 useful, please cite our paper:
+
+```bibtex
+@misc{zhang2026videogaiabenchmarkgeneralai,
+      title={VideoGAIA: A Benchmark for General AI Assistants on Agentic Video Understanding}, 
+      author={Fan Zhang and Guangming Yao and Jinyang Wu and Hao Wu and Zheng Lian and Xinyu Geng and Jingdong Chen and Yi Yuan and Pheng-Ann Heng},
+      year={2026},
+      eprint={2608.14718},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2608.14718}, 
+}
+```
